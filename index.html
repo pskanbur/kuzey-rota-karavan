@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kuzey Rota Karavan | İstanbul Butik Karavan Kiralama</title>
+<meta name="description" content="İstanbul merkezli butik karavan kiralama. B sınıfı ehliyetle kullanılabilen, tam donanımlı, pati dostu karavanlar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{bg:'var(--bg)',card:'var(--card)',ink:'var(--ink)',pri:'var(--pri)',onpri:'var(--onpri)',line:'var(--line)',amb:'#C26D43'},fontFamily:{serif:['Fraunces','Georgia','serif'],sans:['"Plus Jakarta Sans"','system-ui','sans-serif']}}}}</script>
+<style>
+:root{--bg:#F7F3EB;--card:#EFE9DC;--ink:#1E201F;--pri:#1B3B2B;--onpri:#F7F3EB;--line:#1e201f24;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+.tn{font-variant-numeric:tabular-nums}
+.ac{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}.ac.o{grid-template-rows:1fr}
+[aria-expanded=true] .pl{transform:rotate(45deg)}
+.on{border-color:var(--pri)!important;box-shadow:0 0 0 2px var(--pri)}
+:focus-visible{outline:3px solid #C26D43;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ac{transition:none}}
+</style>
+<style type="text/tailwindcss">
+@layer components{
+.b1,.b2,.b3{@apply inline-flex items-center justify-center min-h-[48px] px-6 rounded-full font-bold text-center transition active:scale-95}
+.b1{@apply bg-pri text-onpri}
+.b2{@apply border-2 border-pri text-pri}
+.b3{@apply bg-amb text-white}
+.card{@apply bg-card rounded-3xl border border-line}
+.in{@apply w-full min-h-[48px] px-4 mt-1 rounded-xl border border-line bg-card text-ink}
+.er{@apply text-xs font-semibold text-[#D6492F] mt-1}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" class="absolute" aria-hidden="true">
+<symbol id="logo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 29 15 15l5 8 4-6 9 12Z" fill="currentColor"/><path d="M20 3.5 22.5 9h-5Z" fill="#C26D43"/><rect x="14" y="26.5" width="12" height="4" rx="2" fill="#C26D43"/></symbol>
+<symbol id="van" viewBox="0 0 200 110"><path d="M12 28Q12 14 26 14H118Q138 14 150 32L182 52Q192 57 192 68V82Q192 86 188 86H16Q12 86 12 82Z" fill="currentColor" stroke="#1B3B2B" stroke-width="3" stroke-linejoin="round"/><rect x="50" y="8" width="26" height="6" rx="3" fill="#1B3B2B"/><rect x="13" y="60" width="178" height="8" fill="#1B3B2B"/><rect x="26" y="26" width="40" height="22" rx="5" fill="#BFD8D2" stroke="#1B3B2B" stroke-width="3"/><rect x="74" y="26" width="32" height="22" rx="5" fill="#BFD8D2" stroke="#1B3B2B" stroke-width="3"/><path d="M122 24H132Q140 24 146 33L166 48H122Z" fill="#BFD8D2" stroke="#1B3B2B" stroke-width="3" stroke-linejoin="round"/><rect x="184" y="70" width="8" height="6" rx="2" fill="#F3D27A"/><circle cx="52" cy="86" r="16" fill="#1B3B2B"/><circle cx="150" cy="86" r="16" fill="#1B3B2B"/><circle cx="52" cy="86" r="12" fill="#1E201F"/><circle cx="150" cy="86" r="12" fill="#1E201F"/><circle cx="52" cy="86" r="5" fill="#F7F3EB"/><circle cx="150" cy="86" r="5" fill="#F7F3EB"/></symbol>
+</svg>
+
+<header class="sticky z-50 bg-bg border-b border-line" style="top:env(safe-area-inset-top,0px)">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+<a href="#top" class="flex items-center gap-2 text-pri font-serif font-bold text-lg leading-none"><svg class="w-9 h-9" aria-hidden="true"><use href="#logo"/></svg><span>Kuzey Rota<br><small class="font-sans text-[10px] tracking-[.3em] text-amb font-bold">KARAVAN</small></span></a>
+<nav class="hidden md:flex gap-7 text-sm font-semibold" aria-label="Ana menü"><a href="#filomuz">Filomuz</a><a href="#hesaplayici">Fiyat Hesapla</a><a href="#sss">S.S.S.</a><a href="#iletisim">İletişim</a></nav>
+<div class="flex items-center gap-2"><a href="#hesaplayici" class="b3 !min-h-[44px] !px-4 text-sm">Fiyat Hesapla</a>
+<button id="hb" class="md:hidden w-11 h-11 grid place-items-center rounded-full border border-line" aria-label="Menüyü aç" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</div>
+<nav id="mm" class="hidden md:hidden border-t border-line bg-bg px-4 py-2 text-base font-semibold" aria-label="Mobil menü"><a class="block py-3" href="#filomuz">Filomuz</a><a class="block py-3" href="#hesaplayici">Fiyat Hesapla</a><a class="block py-3" href="#sss">S.S.S.</a><a class="block py-3" href="#iletisim">İletişim</a></nav>
+</header>
+
+<main>
+<section id="top" class="max-w-6xl mx-auto px-4 pt-8 pb-6 md:pt-14 grid md:grid-cols-2 gap-8 items-center">
+<div>
+<p class="text-amb font-bold text-sm mb-3">İstanbul’dan doğaya, butik karavanla</p>
+<h1 class="font-serif font-bold text-4xl sm:text-5xl lg:text-6xl text-pri leading-[1.1]">Evinizi Yanınıza Alın, Rotayı Siz Çizin</h1>
+<p class="mt-4 text-base sm:text-lg leading-relaxed opacity-85 max-w-prose">İstanbul’un karmaşasından çıkıp kendi rotanızı çizmeniz için tam donanımlı, B sınıfı ehliyetle kullanılabilen butik karavanlar.</p>
+<div class="mt-6 flex flex-col sm:flex-row gap-3"><a href="#filomuz" class="b1">Karavanları İncele</a><a href="#hesaplayici" class="b2">Fiyat Hesapla</a></div>
+</div>
+<!-- GERÇEK FOTOĞRAF ALANI: HERO -->
+<div id="hero" class="aspect-[16/9] relative rounded-3xl overflow-hidden" style="background:linear-gradient(#F3D9B1,#E9B58A)"></div>
+</section>
+
+<ul class="max-w-6xl mx-auto px-4 pb-6 grid grid-cols-2 md:grid-cols-4 gap-3 text-xs sm:text-sm font-semibold">
+<li class="card !rounded-2xl px-4 py-3 flex gap-2"><span class="text-amb">✦</span>B Sınıfı Ehliyet Yeterli</li>
+<li class="card !rounded-2xl px-4 py-3 flex gap-2"><span class="text-amb">✦</span>Pati Dostu</li>
+<li class="card !rounded-2xl px-4 py-3 flex gap-2"><span class="text-amb">✦</span>7+ Günde %10 İndirim</li>
+<li class="card !rounded-2xl px-4 py-3 flex gap-2"><span class="text-amb">✦</span>Çekmeköy &amp; SAW Teslimat</li>
+</ul>
+
+<section id="filomuz" class="max-w-6xl mx-auto px-4 py-12">
+<h2 class="font-serif font-bold text-3xl sm:text-4xl text-pri">Filomuz</h2>
+<p class="mt-2 opacity-80 max-w-prose">Üç özel karavan, üç farklı yolculuk. Size uyanı seçin, fiyatı anında görün.</p>
+<div id="fleet" class="mt-8 grid gap-6 md:grid-cols-3"></div>
+</section>
+
+<section id="hesaplayici" class="bg-card py-12">
+<div class="max-w-6xl mx-auto px-4">
+<h2 class="font-serif font-bold text-3xl sm:text-4xl text-pri">Fiyat Hesapla</h2>
+<p class="mt-2 opacity-80">Karavanı, süreyi ve ekstraları seçin; toplam anında güncellenir.</p>
+<div class="mt-8 grid lg:grid-cols-[1.4fr_1fr] gap-6 items-start">
+<div class="space-y-5">
+<div class="bg-bg rounded-3xl border border-line p-5"><h3 class="font-bold mb-3">1. Karavan seçin</h3><div id="pick" class="grid grid-cols-3 gap-2 sm:gap-3"></div></div>
+<div class="bg-bg rounded-3xl border border-line p-5"><h3 class="font-bold mb-3">2. Kiralama süresi</h3>
+<div class="flex items-center justify-center gap-5"><button id="dm" type="button" class="w-12 h-12 rounded-full border-2 border-pri text-pri text-2xl font-bold" aria-label="Bir gün azalt">−</button><div class="text-center w-24"><output id="dn" class="tn text-5xl font-serif font-bold text-pri block"></output><span class="text-sm opacity-70">gün</span></div><button id="dp" type="button" class="w-12 h-12 rounded-full border-2 border-pri text-pri text-2xl font-bold" aria-label="Bir gün artır">+</button></div>
+<input id="dr" type="range" min="3" max="30" step="1" class="w-full mt-4 accent-[#C26D43]" aria-label="Gün sayısı">
+<div class="flex justify-between text-xs opacity-70 tn"><span>Min. 3 gün</span><span>Maks. 30 gün</span></div>
+<div id="qk" class="mt-3 flex flex-wrap gap-2"></div>
+<p id="dnote" class="mt-4 text-sm text-amb font-semibold">7 gün ve üzeri kiralamalarda karavan bedelinde %10 indirim kazanırsınız.</p>
+<p id="dbadge" class="hidden mt-4 inline-block rounded-full bg-pri text-onpri text-sm font-bold px-4 py-2">✓ %10 indirim aktif</p></div>
+<div class="bg-bg rounded-3xl border border-line p-5"><h3 class="font-bold mb-3">3. Ekstra paketler</h3><div id="xt" class="space-y-3"></div></div>
+</div>
+<aside class="bg-bg rounded-3xl border border-line p-5 lg:sticky lg:top-24" aria-live="polite">
+<h3 class="font-serif text-xl font-bold">Fiyat Özeti</h3>
+<div id="sum" class="mt-4 space-y-3 text-sm tn"></div>
+<div class="mt-4 pt-4 border-t border-line flex justify-between items-baseline gap-3"><span class="font-bold">Genel Toplam</span><span id="tot" class="font-serif text-3xl font-bold text-pri tn"></span></div>
+<div class="mt-4 space-y-2 text-xs leading-relaxed"><p class="rounded-xl bg-card px-3 py-2">Tüm fiyatlara %20 KDV dahildir.</p><p class="rounded-xl bg-card px-3 py-2">Araç tesliminde kredi kartından 15.000 TL iade edilebilir provizyon (depozito) alınır.</p></div>
+<button id="rez" type="button" class="b3 w-full mt-5">Rezervasyon Talebi Oluştur</button>
+</aside>
+</div></div>
+</section>
+
+<section id="sss" class="max-w-3xl mx-auto px-4 py-12">
+<h2 class="font-serif font-bold text-3xl sm:text-4xl text-pri">Sıkça Sorulan Sorular</h2>
+<div id="faq" class="mt-6 space-y-3"></div>
+</section>
+</main>
+
+<footer id="iletisim" class="text-[#F7F3EB] px-4 pt-12 pb-8" style="background:#1B3B2B">
+<div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
+<div><div class="flex items-center gap-2 font-serif font-bold text-xl"><svg class="w-10 h-10" aria-hidden="true"><use href="#logo"/></svg>Kuzey Rota Karavan</div>
+<p class="mt-3 text-sm leading-relaxed opacity-85 max-w-sm">İstanbul’dan çıkıp doğaya karışmak isteyenler için tam donanımlı, butik karavanlar. Rotayı siz çizin, gerisini bize bırakın.</p></div>
+<ul class="space-y-3 text-sm">
+<li>Konum: Çekmeköy (Ömerli), İstanbul</li>
+<li>WhatsApp: <a class="underline font-semibold" href="https://wa.me/905550000000" target="_blank" rel="noopener">+90 555 000 00 00</a></li>
+<li>Instagram: <a class="underline font-semibold" href="https://www.instagram.com/kuzeyrotakaravan/" target="_blank" rel="noopener">@kuzeyrotakaravan</a></li>
+<li>E-posta: <a class="underline font-semibold" href="mailto:merhaba@kuzeyrotakaravan.com">merhaba@kuzeyrotakaravan.com</a></li>
+</ul></div>
+<p class="max-w-6xl mx-auto mt-10 pt-6 border-t border-white/20 text-xs opacity-75">© 2026 Kuzey Rota Karavan. Tüm hakları saklıdır.</p>
+</footer>
+
+<div id="md" class="hidden fixed inset-0 z-[70] items-end sm:items-center justify-center p-3 sm:p-6 bg-black/60" role="dialog" aria-modal="true" aria-labelledby="mt">
+<div class="bg-bg w-full max-w-lg rounded-3xl p-5 sm:p-6 max-h-[90vh] overflow-y-auto relative">
+<button id="mx" type="button" class="absolute top-3 right-3 w-11 h-11 rounded-full text-3xl leading-none" aria-label="Kapat">×</button>
+<h3 id="mt" class="font-serif text-2xl font-bold pr-10">Rezervasyon Talebi</h3>
+<p class="text-sm opacity-75 mt-1">Bilgilerinizi girin, talebinizi WhatsApp’tan bize iletin.</p>
+<form id="fm" novalidate class="mt-4 space-y-4">
+<div><label class="block text-sm font-semibold" for="nm">Ad Soyad *</label><input id="nm" class="in" autocomplete="name"><p id="e_nm" class="er hidden">Lütfen adınızı ve soyadınızı yazın.</p></div>
+<div><label class="block text-sm font-semibold" for="ph">Telefon Numarası *</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" class="in"><p id="e_ph" class="er hidden">Lütfen geçerli bir telefon numarası yazın.</p></div>
+<div><label class="block text-sm font-semibold" for="dt">Planlanan Alış Tarihi *</label><input id="dt" type="date" class="in"><p id="e_dt" class="er hidden">Lütfen bugün veya sonraki bir alış tarihi seçin.</p><p id="rt" class="mt-2 text-sm font-semibold text-pri"></p></div>
+<fieldset class="space-y-2"><legend class="text-sm font-semibold mb-1">Teslimat Tercihi</legend>
+<label class="flex gap-3 p-3 rounded-xl border border-line text-sm cursor-pointer has-[:checked]:ring-2 has-[:checked]:ring-pri"><input type="radio" name="tp" checked class="mt-1 accent-[#C26D43]"><span>Çekmeköy (Ömerli) Garajından Teslim (Ücretsiz)</span></label>
+<label class="flex gap-3 p-3 rounded-xl border border-line text-sm cursor-pointer has-[:checked]:ring-2 has-[:checked]:ring-pri"><input type="radio" name="tp" class="mt-1 accent-[#C26D43]"><span>Sabiha Gökçen Havalimanı Teslimatı (Ek ücrete tabidir, bilgi almak istiyorum)</span></label></fieldset>
+<div><p class="text-sm font-semibold mb-1">Talep Özeti</p><pre id="oz" class="whitespace-pre-wrap break-words text-xs leading-relaxed bg-card rounded-2xl p-4 font-sans tn"></pre></div>
+<div class="grid gap-3"><button id="wa" type="button" class="b3 w-full">WhatsApp’tan Gönder</button><button id="cp" type="button" class="b2 w-full">Özeti Kopyala</button></div>
+</form></div></div>
+
+<script>
+const $=i=>document.getElementById(i),p2=n=>String(n).padStart(2,"0");
+const tl=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,".")+" TL";
+const F=[
+{id:"poyraz",img:"",n:"Poyraz",t:"2 Kişilik Kompakt",k:2,p:3200,c:"#C26D43",w:150,g:"linear-gradient(#F5D7B0,#EBB88A)",f:["B sınıfı ehliyet","Güneş paneli","Mini mutfak","Portatif WC","Dış duş"]},
+{id:"defne",img:"",n:"Defne",t:"3 Kişilik Konfor",k:3,p:4400,c:"#F7F3EB",w:175,pop:1,g:"linear-gradient(#E4E2C4,#C4D6B6)",f:["İç banyo &amp; sıcak su","Webasto ısıtıcı","Geniş buzdolabı","Tam mutfak"]},
+{id:"atlas",img:"",n:"Atlas",t:"4 Kişilik Aile VIP",k:4,p:5800,c:"#6F9E80",w:200,g:"linear-gradient(#CFE0DA,#F0DFC0)",f:["Çift yatak","Tavan kliması","Geniş tente","Sınırsız Wi-Fi","Filtre kahve makinesi"]}];
+const X=[{k:"masa",n:"Kamp Masa &amp; Sandalye Seti",p:400},{k:"bisiklet",n:"Bisiklet Taşıyıcı",p:350},{k:"pati",n:"Evcil Hayvan Temizlik Paketi",p:1000},{k:"kasko",n:"Tam Kasko Güvence Paketi",p:500,d:1}];
+const Q=[
+["Hangi sınıf ehliyet ve yaş şartı gerekiyor?","3 karavanımız da 3.500 kg altı olduğu için standart B sınıfı ehliyet yeterlidir. Sürücünün en az 25 yaşında olması ve minimum 3 yıllık ehliyete sahip olması gerekmektedir."],
+["Depozito tutarı ne kadar ve nasıl iade ediliyor?","Araç tesliminde kredi kartınızdan 15.000 TL provizyon (bloke) alınır. Karavanın sorunsuz teslimi ve olası HGS/trafik cezası kontrollerinin ardından en geç 7 iş günü içinde iade edilir."],
+["Yakıt politikası nasıl işliyor?","“Dolu al, dolu bırak” politikasıyla çalışıyoruz. Aracı dolu depo teslim alıyor, dönüşte yine dolu depo teslim ediyorsunuz."],
+["Evcil hayvanımla seyahat edebilir miyim?","Evet, pati dostuyuz! Küçük ve orta ırk evcil hayvanları kabul ediyoruz. Dönüşte yapılan detaylı hijyen temizliği için tek seferlik 1.000 TL temizlik ücreti uygulanır (fiyat hesaplayıcıdan ekleyebilirsiniz)."],
+["Karavanı nereden teslim alıyorum?","Araçlarımızı İstanbul Çekmeköy (Ömerli) bölgesindeki garajımızdan teslim ediyoruz. Talep etmeniz durumunda ek ücret karşılığında Sabiha Gökçen Havalimanı’na teslimat da sağlayabiliyoruz."]];
+const S={v:"defne",d:5,x:{}};
+
+const sc=(c,w)=>{const h=w*.55;return`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" class="absolute inset-0 w-full h-full" aria-hidden="true"><circle cx="300" cy="100" r="30" fill="#F7F3EB" opacity=".85"/><path d="M0 215 70 125 120 178 190 98 270 205 330 145 400 215V300H0Z" fill="#2F5D45" opacity=".5"/><path d="M0 245Q90 195 180 235T400 225V300H0Z" fill="#2F6B4C"/><path d="M0 266H400V300H0Z" fill="#1B3B2B"/><path d="M30 266 46 212 62 266ZM54 266 68 226 82 266ZM322 266 338 208 354 266ZM348 266 362 224 376 266Z" fill="#1B3B2B"/><use href="#van" x="${200-w/2}" y="${268-h*.89}" width="${w}" height="${h}" style="color:${c}"/></svg>`};
+$("hero").innerHTML=sc("#F7F3EB",210);
+
+$("fleet").innerHTML=F.map(x=>`<article class="card overflow-hidden flex flex-col">
+<!-- GERÇEK FOTOĞRAF ALANI: ${x.n.toUpperCase()} -->
+<div class="aspect-[4/3] relative" style="background:${x.g}">${x.img?`<img src="${x.img}" alt="${x.n} karavanı" class="w-full h-full object-cover absolute inset-0">`:sc(x.c,x.w)}${x.pop?'<span class="absolute top-3 left-3 bg-amb text-white text-xs font-bold px-3 py-1 rounded-full">En Popüler</span>':""}<span class="absolute top-3 right-3 bg-bg text-ink text-xs font-bold px-3 py-1 rounded-full">${x.k} Kişilik</span></div>
+<div class="p-5 flex flex-col flex-1"><h3 class="font-serif text-2xl font-bold">${x.n}</h3><p class="text-sm opacity-75">${x.t}</p>
+<p class="mt-3 tn"><span class="text-3xl font-bold text-pri">${tl(x.p)}</span> <span class="text-sm opacity-75">/ gün</span></p>
+<ul class="mt-4 space-y-2 text-sm flex-1">${x.f.map(i=>`<li class="flex gap-2"><span class="text-amb">✓</span><span>${i}</span></li>`).join("")}</ul>
+<button type="button" data-pick="${x.id}" class="b1 w-full mt-5">Bunu Seç</button></div></article>`).join("");
+
+$("pick").innerHTML=F.map(x=>`<button type="button" data-id="${x.id}" class="rounded-2xl border border-line bg-card p-2 sm:p-3 text-center min-h-[96px]">${x.img?`<img src="${x.img}" alt="" class="w-14 h-10 object-cover rounded-lg mx-auto">`:`<svg viewBox="0 0 200 110" class="w-14 mx-auto" aria-hidden="true"><use href="#van" width="200" height="110" style="color:${x.c}"/></svg>`}<b class="block text-sm mt-1">${x.n}</b><span class="tn text-xs opacity-80">${tl(x.p)}</span></button>`).join("");
+$("qk").innerHTML=[3,5,7,10,14].map(n=>`<button type="button" data-q="${n}" class="min-h-[44px] px-4 rounded-full border border-line bg-card font-semibold text-sm tn">${n} gün</button>`).join("");
+$("xt").innerHTML=X.map(x=>`<label class="flex items-center gap-3 p-4 min-h-[64px] rounded-2xl border border-line bg-card cursor-pointer has-[:checked]:ring-2 has-[:checked]:ring-pri"><input type="checkbox" data-x="${x.k}" class="w-5 h-5 accent-[#C26D43] shrink-0"><span class="flex-1 text-sm font-semibold">${x.n}</span><span class="tn text-sm font-bold whitespace-nowrap">+${tl(x.p)}${x.d?" / gün":""}</span></label>`).join("");
+$("faq").innerHTML=Q.map(([q,a])=>`<div class="card"><button type="button" aria-expanded="false" class="w-full flex justify-between items-center gap-4 text-left p-5 font-semibold min-h-[56px]"><span>${q}</span><span class="pl text-2xl text-amb transition-transform duration-300" aria-hidden="true">+</span></button><div class="ac"><div class="overflow-hidden"><p class="px-5 pb-5 text-sm leading-relaxed opacity-90">${a}</p></div></div></div>`).join("");
+
+function calc(){const v=F.find(x=>x.id===S.v),d=S.d,raw=v.p*d,disc=d>=7?Math.round(raw*.1):0;
+const ex=X.filter(x=>S.x[x.k]).map(x=>({n:x.n,l:x.d?`${tl(x.p)} × ${d} gün`:"",a:x.d?x.p*d:x.p}));
+return{v,d,raw,disc,ex,tot:raw-disc+ex.reduce((s,e)=>s+e.a,0)}}
+
+function render(){const c=calc();
+$("pick").querySelectorAll("button").forEach(b=>{const o=b.dataset.id===S.v;b.classList.toggle("on",o);b.setAttribute("aria-pressed",o)});
+$("qk").querySelectorAll("button").forEach(b=>b.classList.toggle("on",+b.dataset.q===S.d));
+$("dn").textContent=S.d;$("dr").value=S.d;
+$("dnote").classList.toggle("hidden",S.d>=7);$("dbadge").classList.toggle("hidden",S.d<7);
+const r=(a,b,k="")=>`<div class="flex justify-between gap-3 ${k}"><span>${a}</span><b class="whitespace-nowrap">${b}</b></div>`,sm=t=>`<br><small class="opacity-70 font-normal">${t}</small>`;
+$("sum").innerHTML=r(`${c.v.n} × ${c.d} gün`+sm(tl(c.v.p)+" / gün"),tl(c.raw))
++(c.disc?r("7+ Gün %10 İndirimi","−"+tl(c.disc),"bg-pri text-onpri rounded-xl px-3 py-2"):"")
++c.ex.map(e=>r(e.n+(e.l?sm(e.l):""),tl(e.a))).join("");
+$("tot").textContent=tl(c.tot);if(!md.classList.contains("hidden"))fm()}
+const sd=n=>{S.d=Math.min(30,Math.max(3,n|0));render()};
+
+$("fleet").onclick=e=>{const b=e.target.closest("[data-pick]");if(b){S.v=b.dataset.pick;render();$("hesaplayici").scrollIntoView({behavior:"smooth"})}};
+$("pick").onclick=e=>{const b=e.target.closest("[data-id]");if(b){S.v=b.dataset.id;render()}};
+$("qk").onclick=e=>{const b=e.target.closest("[data-q]");if(b)sd(+b.dataset.q)};
+$("xt").onchange=e=>{S.x[e.target.dataset.x]=e.target.checked;render()};
+$("dm").onclick=()=>sd(S.d-1);$("dp").onclick=()=>sd(S.d+1);$("dr").oninput=e=>sd(+e.target.value);
+$("faq").onclick=e=>{const b=e.target.closest("button");if(!b)return;const o=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",o);b.nextElementSibling.classList.toggle("o",o)};
+const mm=$("mm"),hb=$("hb"),tg=h=>{mm.classList.toggle("hidden",h);hb.setAttribute("aria-expanded",!h)};
+hb.onclick=()=>tg(!mm.classList.contains("hidden"));mm.onclick=e=>{if(e.target.closest("a"))tg(true)};
+
+const md=$("md"),n0=new Date(),today=`${n0.getFullYear()}-${p2(n0.getMonth()+1)}-${p2(n0.getDate())}`;$("dt").min=today;let tr=0;
+const fd=v=>v?v.split("-").reverse().join("."):"";
+const rd=()=>{const v=$("dt").value;if(!v)return"";const[y,m,d]=v.split("-").map(Number),t=new Date(Date.UTC(y,m-1,d+S.d));return`${p2(t.getUTCDate())}.${p2(t.getUTCMonth()+1)}.${t.getUTCFullYear()}`};
+function fm(){const c=calc(),v=$("dt").value;$("rt").textContent="Dönüş Tarihi: "+(rd()||"alış tarihi seçince hesaplanır");
+const L=["Kuzey Rota Karavan - Rezervasyon Talebi","","Ad Soyad: "+($("nm").value.trim()||"-"),"Telefon: "+($("ph").value.trim()||"-"),`Karavan: ${c.v.n} (${c.v.t}) - ${tl(c.v.p)}/gün`,"Alış Tarihi: "+(fd(v)||"-"),"Dönüş Tarihi: "+(rd()||"-"),"Süre: "+c.d+" gün","Teslimat: "+document.querySelector("input[name=tp]:checked").parentElement.textContent.trim(),"","Karavan Bedeli: "+tl(c.raw)];
+if(c.disc)L.push("7+ Gün %10 İndirim: -"+tl(c.disc));
+L.push(c.ex.length?"Ekstralar:":"Ekstralar: Seçilmedi");
+c.ex.forEach(e=>L.push("- "+e.n.replace("&amp;","&")+(e.l?" ("+e.l+")":"")+": "+tl(e.a)));
+L.push("","Genel Toplam: "+tl(c.tot)+" (%20 KDV dahil)");const t=L.join("\n");$("oz").textContent=t;return t}
+function chk(){const a=$("nm").value.trim().length>1,b=$("ph").value.replace(/\D/g,"").length>=10,c=$("dt").value>=today;
+$("e_nm").classList.toggle("hidden",a);$("e_ph").classList.toggle("hidden",b);$("e_dt").classList.toggle("hidden",c);return a&&b&&c}
+const ropen=()=>{md.classList.remove("hidden");md.classList.add("flex");document.body.style.overflow="hidden";fm()};
+const rclose=()=>{md.classList.add("hidden");md.classList.remove("flex");document.body.style.overflow=""};
+$("rez").onclick=ropen;$("mx").onclick=rclose;md.onclick=e=>{if(e.target===md)rclose()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")rclose()});
+["input","change"].forEach(ev=>$("fm").addEventListener(ev,()=>{fm();if(tr)chk()}));
+$("wa").onclick=()=>{tr=1;if(chk())window.open("https://wa.me/905550000000?text="+encodeURIComponent(fm()),"_blank","noopener")};
+$("cp").onclick=async()=>{tr=1;if(!chk())return;const t=fm();
+try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(__){}a.remove()}
+const b=$("cp");b.textContent="Kopyalandı ✓";setTimeout(()=>b.textContent="Özeti Kopyala",2000)};
+$("fm").onsubmit=e=>e.preventDefault();
+render();
+</script>
+</body>
+</html>
